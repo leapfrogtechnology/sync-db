@@ -1082,10 +1082,10 @@ tarn@^3.1.0:
   resolved "https://registry.yarnpkg.com/tarn/-/tarn-3.1.2.tgz#d2922d34a232c8b027605f3873a9c55318ce4f34"
   integrity sha512-3RTvqKZcK/17jnJ8rMKFXbyNogywTs1z0gVPPwFsJGX46rkmUHOdIaSQ/aVO1rS7nH+soiXiWk7rvUXxndm8Dg==
 
-tedious@^20.3.8:
-  version "20.3.8"
-  resolved "https://registry.yarnpkg.com/tedious/-/tedious-20.3.8.tgz#4080eecfe9f767e401394b8882daf1ca0c01ed89"
-  integrity sha512-ZrJiwyGn340Sa0V0g37Xqj5bvmJ1riYwvEtg7zdm/lpw70f2ZNIQ2fvHmntU5fEOorWDa48Jo1oKYAuUP+rh7Q==
+tedious@^20.4.1:
+  version "20.4.1"
+  resolved "https://registry.yarnpkg.com/tedious/-/tedious-20.4.1.tgz#db8ef32b51f512dab1fd13a74737aad802727372"
+  integrity sha512-6PwHbFQMu8Pxqyj8uF/LhteO6O1tT2g+WUs/XQPACVAzaxEpdtJWvpTPGNorljH0ye6wMbOuPaCaN8on4WjGaQ==
   dependencies:
     "@azure/core-auth" "^1.10.1"
     "@azure/identity" "^4.13.1"
